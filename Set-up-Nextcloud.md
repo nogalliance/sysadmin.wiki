@@ -36,7 +36,7 @@ Now that http and https both work let's make sure that we always use https:
 - In the left menu select "Database Users"
 - Click the green button "Add new user"
 - Select the Client account of the NOG
-- As "Database user" use `cloud` (this will be prefixed by `c..` where `..` is the ID of the client account, you can look that up by selecting "Client" in the top menu)
+- As "Database user" use `cloud` (this will automatically be prefixed by `c..` where `..` is the ID of the client account, you can look that up by selecting "Client" in the top menu)
 - Set or generate a password for the database user
 - Save
 
@@ -45,7 +45,7 @@ Now that http and https both work let's make sure that we always use https:
 - In the left menu select "Databases"
 - Click on the green button "Add new database"
 - Select the NOG's website
-- As "Database name" use `cloud` (this will be prefixed by `c..` where `..` is the ID of the client account, you can look that up by selecting "Client" in the top menu)
+- As "Database name" use `cloud` (this will automatically be prefixed by `c..` where `..` is the ID of the client account, you can look that up by selecting "Client" in the top menu)
 - As "Database user" select the user you created in the previous step
 - As "Database charset" select "UTF8MB4"
 - Save
@@ -76,3 +76,5 @@ Then wait a bit until the FTP user is created.
 - When asked to create an administrator account use username `admin` and a secure password
 - Open the "Storage & database" options
 - Select "MySQL/MariaDB"
+- Fill in the database name and user (including the `c..` prefix) and password that you created previously
+- Click "Finish installation"
