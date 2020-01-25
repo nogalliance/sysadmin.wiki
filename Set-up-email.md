@@ -1,6 +1,8 @@
+# Setting up email for a NOG
+
 Coordinate with the NOG how they want their email handled. We can host the mailboxes for them, or we can forward email to existing mailboxes, or a combination of the two. Some NOGs won't use us for their email at all, and that is fine too.
 
-# Set up the domain for email
+## Set up the domain for email
 
 For all the domain names that the NOG wants to receive email do:
 
@@ -13,7 +15,7 @@ For all the domain names that the NOG wants to receive email do:
 - Set the spamfilter to "Normal"
 - Save
 
-# Set up domain aliases
+## Set up domain aliases
 
 If the NOG has multiple domains then add them as aliases for their `nog.community` domain:
 
@@ -25,7 +27,7 @@ If the NOG has multiple domains then add them as aliases for their `nog.communit
 - Select the `nog.community` domain name as "Destination"
 - Save
 
-# Setting up mailboxes
+## Setting up mailboxes
 
 If the NOG wants to host their mailboxes with us then we can create them:
 
@@ -46,7 +48,7 @@ The user of a mailbox can also log in to [admin.nogalliance.org](https://admin.n
 
 All mailboxes can be used on https://webmail.nogalliance.org/, just log in with email address and password.
 
-# Setting up mailbox aliases
+## Setting up mailbox aliases
 
 An alias is an extra email address for a mailbox. The mailbox user can then also use this alias when sending email from the webmail interface.
 
@@ -61,7 +63,7 @@ An alias is an extra email address for a mailbox. The mailbox user can then also
 
 NOGs can also log in to [admin.nogalliance.org](https://admin.nogalliance.org) themselves using the username and password created when [setting up their client account](Setting-up-a-new-NOG-account) to manage their own mailbox aliases.
 
-# Setting up forwarding rules
+## Setting up forwarding rules
 
 A forward is used to forward mail to a remote mailserver or to a group of mailboxes.
 
@@ -77,7 +79,7 @@ A forward is used to forward mail to a remote mailserver or to a group of mailbo
 
 NOGs can also log in to [admin.nogalliance.org](https://admin.nogalliance.org) themselves using the username and password created when [setting up their client account](Setting-up-a-new-NOG-account) to manage their own email forwards.
 
-# Setting up catch-all
+## Setting up catch-all
 
 A catch-all forwards all mail sent to non-existent email addresses.
 
