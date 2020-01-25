@@ -1,6 +1,8 @@
+# Setting up a mailing list for a NOG
+
 **Note:** Because of issues with the Mailman web interface we host all mailing lists under `nogalliance.org`.
 
-# Setting up a mailing list
+## Setting up a mailing list
 
 - Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
 - In the top menu select "Email"
@@ -13,7 +15,7 @@
 - Set or generate a password for the list admin
 - Save
 
-# Set up the list details
+## Set up the list details
 
 - Go to the mailing list admin at `https://nogalliance.org/cgi-bin/mailman/admin/<listname>`, for example https://nogalliance.org/cgi-bin/mailman/admin/ugnog-members
 - Log in with the list password you created in the previous step
@@ -24,7 +26,7 @@
 - The rest can be changed as well, but usually the defaults are good enough for now
 - At the bottom click "Submit Your Changes"
 
-# Set up the mailing list aliases
+## Set up the mailing list aliases
 
 Because we always use `nogalliance.org` as the domain name the NOG probably wants to have an alias for the list under their own domain name(s).
 
