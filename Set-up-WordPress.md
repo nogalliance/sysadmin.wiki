@@ -53,3 +53,23 @@ When the installation has finished we need to adjust some settings:
 - Fill in the "Email Address" for the site administrator
 - Set the correct "Time Zone", "Date Format" and "Time Format" for the region the NOG is in
 - Click "Save Changes"
+
+# Add website to dashboard
+
+First install the plugin in WordPress:
+
+- Open `https://<website>/wp-admin` in your browser
+- Log in with the admin username and password you set in the previous steps
+- In the left menu under "Plugins" select "Add New"
+- In the top right of the screen search for "infinitewp"
+- For the "InfiniteWP Client" click "Install Now"
+- After it is installed click "Activate"
+- Click on "Copy details"
+
+Then add it to the dashboard:
+
+- Log in to `https://nogalliance.org/central/v3/`
+- In the bottom left click "Add Site"
+- In the "Add a WordPress Site" window paste the details you copied in the previous step
+- Click "Add Site"
+- Click "Save Changes"
