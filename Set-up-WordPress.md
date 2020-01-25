@@ -31,6 +31,18 @@ Now that http and https both work let's make sure that we always use https:
 - Enable "Rewrite HTTP to HTTPS"
 - Save
 
+# Add aliases
+
+If the website is going to be used on multiple domains we have to create aliases for them:
+
+- In the left menu select "Aliasdomain for website"
+- Click the green button "Add new Aliasdomain"
+- Enter the "Domain" name
+- The "Parent Website" is the NOG's website you created above
+- "Redirect Type" is usually "R=301,L"
+- If the `www` subdomain exists leave the Auto-Subdomain, otherwise change it to "None"
+- Save
+
 # Install WordPress
 
 ISPConfig provides a quick-install for different apps, including WordPress:
