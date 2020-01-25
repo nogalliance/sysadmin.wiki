@@ -43,7 +43,11 @@ exit
 # Set up the worker and webserver as root
 sudo -i
 
-# Setting up the worker
+# Enable the celery worker
+systemctl enable indico@<name>.service
+systemctl start indico@<name>.service
+
+# Setting up the web service
 cd /etc/uwsgi/apps-available/
 cp _tpl.ini <name>.ini
 vi <name>.ini
