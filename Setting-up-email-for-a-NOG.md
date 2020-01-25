@@ -39,3 +39,49 @@ If the NOG wants to host their mailboxes with us then we can create them:
 - Save
 
 NOGs can also log in to [admin.nogalliance.org](https://admin.nogalliance.org) themselves using the username and password created when [setting up their client account](Setting-up-a-new-NOG-account) to manage their own mailboxes.
+
+# Setting up mailbox aliases
+
+An alias is an extra email address for a mailbox. The mailbox user can then also use this alias when sending email from the webmail interface.
+
+- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
+- In the top menu select "Email"
+- In the left menu select "Email Alias"
+- Click the green button "Add new Email alias"
+- Fill in the email address for the alias
+- Select the existing mailbox as the destination
+- Enable greylisting for extra anti-spam protection (this will make receiving email slower though)
+- Save
+
+NOGs can also log in to [admin.nogalliance.org](https://admin.nogalliance.org) themselves using the username and password created when [setting up their client account](Setting-up-a-new-NOG-account) to manage their own mailbox aliases.
+
+# Setting up forwarding rules
+
+A forward is used to forward mail to a remote mailserver or to a group of mailboxes.
+
+- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
+- In the top menu select "Email"
+- In the left menu select "Email Forward"
+- Click the green button "Add new Email forward"
+- Fill in the email address for the alias
+- Add one or more destinations under "Destination email"
+- Check the "Send as" checkbox
+- Enable greylisting for extra anti-spam protection (this will make receiving email slower though)
+- Save
+
+NOGs can also log in to [admin.nogalliance.org](https://admin.nogalliance.org) themselves using the username and password created when [setting up their client account](Setting-up-a-new-NOG-account) to manage their own email forwards.
+
+# Setting up catch-all
+
+A catch-all forwards all mail sent to non-existent email addresses.
+
+- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
+- In the top menu select "Email"
+- In the left menu select "Email Catchall"
+- Click the green button "Add new Catchall"
+- Add the destinations email address under "Destination email"
+- Enable greylisting for extra anti-spam protection (this will make receiving email slower though)
+- Save
+
+NOGs can also log in to [admin.nogalliance.org](https://admin.nogalliance.org) themselves using the username and password created when [setting up their client account](Setting-up-a-new-NOG-account) to manage their own email catch-all.
+
