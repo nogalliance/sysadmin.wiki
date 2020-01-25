@@ -2,7 +2,7 @@
 
 ## Admin Manuals
 
-- [Setting up a new NOG account](Setting-up-a-new-NOG-account)
+- [Setting up a new NOG account](Create-NOG-Client)
 - [Setting up DNS for a NOG](Setting-up-DNS-for-a-NOG)
 - [Setting up email for a NOG](Setting-up-email-for-a-NOG)
 - [Setting up a mailing list for a NOG](Setting-up-a-mailing-list-for-a-NOG)
