@@ -1,6 +1,6 @@
 # Welcome to the GNA ISPConfig wiki!
 
-## Manuals
+## Admin Manuals
 
 - [Setting up a new NOG account](Setting-up-a-new-NOG-account)
 - [Setting up DNS for a NOG](Setting-up-DNS-for-a-NOG)
