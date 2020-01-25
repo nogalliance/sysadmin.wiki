@@ -19,3 +19,22 @@
   - As hostname use `cloud.` followed by the region/country of the NOG (for UgNOG for example use `cloud.ug`)
   - As target hostname use `nog.community.` (don't forget the `.` at the end!)
   - And Save
+
+# Using a domain name hosted by the NOG
+- Set up the CNAME records under `nog.community` as described above
+- Ask the NOG to create CNAME records that point to the names you created under `nog.community` (yes, CNAME chains are not the most efficient, but this way we have a more consistent structure that is easier to manage)
+- Add the names that the NOG created as aliases for the website etc.
+
+# Hosting a domain name for a NOG
+We will also host the NOG's domain name on request
+
+- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
+- In the top menu select "DNS"
+- In the menu on the left select "Add DNS-Zone" under "DNS-Wizard"
+- Select template "NOG Template"
+- Select the Client account of the NOG
+- Enter the domain name
+- Check the DNSSEC box
+- Click "Create DNS-Record"
+
+This will create the basic settings for the zone and push it to the two public authoritative DNS servers `ns1.nogalliance.org` and `ns2.nogalliance.org`. CNAME records for `cloud` and `events` are also created.
