@@ -1,4 +1,4 @@
-# Welcome to the GNA ISPConfig wiki!
+# Welcome to the GNA Sysadmin wiki!
 
 ## Admin Manuals
 
