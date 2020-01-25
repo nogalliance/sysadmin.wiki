@@ -34,4 +34,4 @@ Because we always use `nogalliance.org` as the domain name the NOG probably want
 - Under `acceptable_aliases` add any other email address for this mailing list (like `members@ug.nog.community` etc)
 - At the bottom click "Submit Your Changes"
 
-If we are hosting the email for the NOG then we also need to configure the forwarding to the `<listname>@nogalliance.org` address. Configure that using the [forwarding rules](Setting-up-email-for-a-NOG#user-content-setting-up-forwarding-rules).
+If we are hosting the email for the NOG then we also need to configure the forwarding to the `<listname>@nogalliance.org` address. Configure that using the [forwarding rules](Setting-up-email-for-a-NOG#user-content-setting-up-forwarding-rules) using `<listname>@nogalliance.org` as the destination.
