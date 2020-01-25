@@ -37,6 +37,7 @@ vi <name>.conf
 export INDICO_CONFIG=~/etc/ugnog.conf
 indico db prepare
 
+# Stop being user indico
 exit
 
 # Set up the worker and webserver as root
@@ -47,5 +48,18 @@ cd /etc/uwsgi/apps-available/
 cp _tpl.ini <name>.ini
 vi <name>.ini
 ln -s /etc/uwsgi/apps-available/<name>.ini /etc/uwsgi/apps-enabled/
+service uwsgi restart
 
+# Configure the webserver
+cd /etc/nginx/sites-available/
+cp _tpl.conf <name>.conf
+vi <name>.conf
+ln -s /etc/nginx/sites-available/<name>.conf /etc/nginx/sites-enabled/
+service nginx restart
+
+# Configure Let's Encrypt
+certbot -d events.<domain>
+# When asked choose "2: Redirect"
 ```
+
+Indico has now been installed, but not yet configured. Please go to `https://events.<domain>/bootstrap` to finish the installation.
