@@ -78,3 +78,28 @@ Then wait a bit until the FTP user is created.
 - Select "MySQL/MariaDB"
 - Fill in the database name and user (including the `c..` prefix) and password that you created previously
 - Click "Finish installation"
+
+Now the basic Nextcloud server is ready.
+
+# Using WordPress users to log in
+
+By default Nextcloud uses its own user database. To use the WordPress user database follow these steps:
+
+- Open `https://cloud.<domain>/` in your browser and log in as `admin`
+- Click on the button in the top-right corner (looks like a cogwheel or the letter A) and select "Apps"
+- In the list on the left select "Security"
+- Find the "User and Group SQL Backends" plugin and click "Download and enable"
+- Click on the button in the top-right corner (looks like a cogwheel or the letter A) and select "Settings"
+- In the list on the left select "SQL Backends"
+- As "SQL driver" select "MySQL"
+- As "Hostname" use `localhost`
+- As "Database" use the database created when installing WordPress
+- As "Username" use the database username created when installing WordPress
+- As "Password" use the database password created when installing WordPress
+- As "Hash algorithm" select "Portable PHP password"
+- As "Table name" use `wp_users`
+- As "Username" column use `user_login`
+- As "Email" column use `user_email`
+- As "Password" column use `user_pass`
+- As "Display name" column use `display_name`
+- Click "Save"
