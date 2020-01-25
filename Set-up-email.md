@@ -4,12 +4,15 @@ Coordinate with the NOG how they want their email handled. We can host the mailb
 
 NOGs can also log in to [admin.nogalliance.org](https://admin.nogalliance.org) themselves using the username and password created when [setting up their client account](Create-NOG-Client) to manage their own mailboxes, aliases, forwards etc.
 
+For all the following procedures we start with:
+
+- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
+- In the top menu select "Email"
+
 ## Set up the domain for email
 
 For all the domain names that the NOG wants to receive email do:
 
-- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
-- In the top menu select "Email"
 - In the left menu select "Domain"
 - Click the green button "Add new Domain"
 - Select the Client account of the NOG
@@ -21,8 +24,6 @@ For all the domain names that the NOG wants to receive email do:
 
 If the NOG has multiple domains then add them as aliases for their `nog.community` domain:
 
-- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
-- In the top menu select "Email"
 - In the left menu select "Domain Alias"
 - Click the green button "Add new Domain alias"
 - Select the alternative domain name as "Source"
@@ -33,8 +34,6 @@ If the NOG has multiple domains then add them as aliases for their `nog.communit
 
 If the NOG wants to host their mailboxes with us then we can create them:
 
-- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
-- In the top menu select "Email"
 - In the left menu select "Email Mailbox"
 - Click the green button "Add new Mailbox"
 - Fill in the name of the person/role
@@ -52,8 +51,6 @@ The user of a mailbox can also log in to [admin.nogalliance.org](https://admin.n
 
 An alias is an extra email address for a mailbox. The mailbox user can then also use this alias when sending email from the webmail interface.
 
-- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
-- In the top menu select "Email"
 - In the left menu select "Email Alias"
 - Click the green button "Add new Email alias"
 - Fill in the email address for the alias
@@ -65,8 +62,6 @@ An alias is an extra email address for a mailbox. The mailbox user can then also
 
 A forward is used to forward mail to a remote mailserver or to a group of mailboxes.
 
-- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
-- In the top menu select "Email"
 - In the left menu select "Email Forward"
 - Click the green button "Add new Email forward"
 - Fill in the email address for the alias
@@ -79,8 +74,6 @@ A forward is used to forward mail to a remote mailserver or to a group of mailbo
 
 A catch-all forwards all mail sent to non-existent email addresses.
 
-- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
-- In the top menu select "Email"
 - In the left menu select "Email Catchall"
 - Click the green button "Add new Catchall"
 - Add the destinations email address under "Destination email"
