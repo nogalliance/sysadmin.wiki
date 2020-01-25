@@ -1,3 +1,5 @@
+Coordinate with the NOG how they want their email handled. We can host the mailboxes for them, or we can forward email to existing mailboxes, or a combination of the two. Some NOGs won't use us for their email at all, and that is fine too.
+
 # Set up the domain for email
 
 For all the domain names that the NOG wants to receive email do:
