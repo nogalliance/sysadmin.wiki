@@ -31,24 +31,25 @@ Now that http and https both work let's make sure that we always use https:
 - Enable "Rewrite HTTP to HTTPS"
 - Save
 
-# Create a database user
+# Install WordPress
 
-WordPress needs a database, and to create a database we first need to create a user that will own the database:
+ISPConfig provides a quick-install for different apps, including WordPress:
 
-- In the left menu select "Database Users"
-- Click the green button "Add new user"
-- Select the Client account of the NOG
-- As database user enter "wp"
-- Set or generate a password for that username
+- In the left menu select "Available packages"
+- Look for the "WordPress" package and select the latest version
+- Click the green button "Install this package"
+- As "Install location" select the website and leave the directory path empty
+- Set or generate a password for the admin user
+- Check "I accept the license"
+- Click "Install"
 
-The username is automatically prefixed with "c00" where `00` is the ID of the client. You can double-check that ID by selecting top menu "Client". The list of clients will show the ID.
+When the installation has finished we need to adjust some settings:
 
-# Create a database
-
-- In the left menu select "Databases"
-- Click the green button "Add new Database"
-- Select the site you created for the NOG
-- As database name enter "wp"
-- Select the "Database user" you just created
-- Change the "Database charset" to "UTF8MB4"
-- Save
+- Open `https://<website>/wp-admin` in your browser
+- Log in with the admin username and password you set in the previous step
+- In the left menu select "Settings"
+- Set the "Site Title" and "Tagline" to something sensible
+- Make sure both URLs start with `https://`
+- Fill in the "Email Address" for the site administrator
+- Set the correct "Time Zone", "Date Format" and "Time Format" for the region the NOG is in
+- Click "Save Changes"
