@@ -1,4 +1,6 @@
-# Using `nog.community`
+# Setting up DNS for a NOG
+
+## Using `nog.community`
 
 - Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
 - In the top menu select "DNS"
@@ -20,12 +22,12 @@
   - As target hostname use `nog.community.` (don't forget the `.` at the end!)
   - And Save
 
-# Using a domain name hosted by the NOG
+## Using a domain name hosted by the NOG
 - Set up the CNAME records under `nog.community` as described above
 - Ask the NOG to create CNAME records that point to the names you created under `nog.community` (yes, CNAME chains are not the most efficient, but this way we have a more consistent structure that is easier to manage)
 - Add the names that the NOG created as aliases for the website etc.
 
-# Hosting a domain name for a NOG
+## Hosting a domain name for a NOG
 We will also host the NOG's domain name on request
 
 - Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
