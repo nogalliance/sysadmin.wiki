@@ -11,6 +11,11 @@
   - As hostname use the region/country of the NOG (for UgNOG for example use `ug`)
   - As target hostname use `nog.community.` (don't forget the `.` at the end!)
   - And Save
+- Also set up the DNS for the `www` subdomain:
+  - Press the green "CNAME" button to create a new CNAME
+  - As hostname use `www.` followed by the region/country of the NOG (for UgNOG for example use `www.ug`)
+  - As target hostname use `nog.community.` (don't forget the `.` at the end!)
+  - And Save
 - Then we set up the DNS for Indico:
   - Press the green "CNAME" button to create a new CNAME
   - As hostname use `events.` followed by the region/country of the NOG (for UgNOG for example use `events.ug`)
