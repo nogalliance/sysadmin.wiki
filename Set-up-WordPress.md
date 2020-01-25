@@ -66,6 +66,12 @@ This will automatically create the necessary database user and database. When th
 - Set the correct "Time Zone", "Date Format" and "Time Format" for the region the NOG is in
 - Click "Save Changes"
 
+Then:
+
+- In the left menu under "Settings" select "Permalinks"
+- Change it to one of the options that is not "Plain", usually "Month and name" is fine
+- Click "Save Changes"
+
 # Add website to dashboard
 
 First install the plugin in WordPress:
@@ -85,3 +91,37 @@ Then add it to the dashboard:
 - In the "Add a WordPress Site" window paste the details you copied in the previous step
 - Click "Add Site"
 - Click "Save Changes"
+
+# Add plugins
+
+To add some functionality to the websites we host, we always install the following plugins:
+
+- "Absolute Relative URLs" by Andrew Patterson
+- "Broken Link Checker" by ManageWP
+- "Health Check & Troubleshooting" by The WordPress Community
+- "Security Headers" by Simon Waters
+- "Wordfence Security – Firewall & Malware Scan" by Wordfence
+- "WP OAuth Server" by WP OAuth Server
+- "WP Super Cache" by Automattic
+
+To install these plugins repeat the following steps for each plugin:
+
+- In the left menu under "Plugins" select "Add New"
+- In the top right of the screen search for the name of the plugin
+- Find the plugin in the screen and click "Install Now"
+- After it is installed click "Activate"
+- Answer any questions the plugin might ask for (like the admin's email address)
+
+# Configuring the plugins
+
+## Wordfence
+
+- In the left menu select "Wordfence"
+- At the top of the screen click on the "Yes, enable auto-update" link
+- Click the button "Click here to configure"
+- Click "Download .htaccess"
+- Click "Continue"
+- Click "Close"
+- Click the button "Dismiss"
+
+It will take a few minutes for the configuration to become active.
