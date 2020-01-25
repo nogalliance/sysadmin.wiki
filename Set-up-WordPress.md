@@ -43,7 +43,7 @@ ISPConfig provides a quick-install for different apps, including WordPress:
 - Check "I accept the license"
 - Click "Install"
 
-When the installation has finished we need to adjust some settings:
+This will automatically create the necessary database user and database. When the installation has finished we need to adjust some settings:
 
 - Open `https://<website>/wp-admin` in your browser
 - Log in with the admin username and password you set in the previous step
