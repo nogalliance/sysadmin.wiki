@@ -125,3 +125,31 @@ To install these plugins repeat the following steps for each plugin:
 - Click the button "Dismiss"
 
 It will take a few minutes for the configuration to become active.
+
+## HTTP headers
+
+- In the left menu under "Settings" select "HTTP Headers"
+- Select "Disable content sniffing"
+- Set the "HSTS Time to live" to "31536000" seconds (1 year)
+- Click "Save Changes"
+
+## WP Super Cache
+
+- In the left menu under "Settings" select "WP Super Cache"
+- Select "Caching on"
+- Click "Update Status"
+
+## OAuth Server
+
+- In the left menu under "OAuth Server" select "Settings"
+- Select "OAuth Server Enabled"
+- Click "Save Changes"
+
+If this NOG will get an Indico server then configure that as a client:
+
+- In the left menu under "OAuth Server" select "Clients"
+- Click the button "Add New Client"
+- Set "Client Name" to "Indico"
+- Click "Create Client"
+
+Store the "Client ID" and "Client Secret". You'll need them later when setting up Indico.
