@@ -23,6 +23,14 @@ Now wait a while until the website is created and the SSL certificate has been c
 - Enable "Let's Encrypt SSL" again (the failure will have turned it off)
 - Save
 
+Now that http and https both work let's make sure that we always use https:
+
+- In the left menu select "Website"
+- Select the website from the list
+- Click on the "Redirect" tab
+- Enable "Rewrite HTTP to HTTPS"
+- Save
+
 # Create a database user
 
 WordPress needs a database, and to create a database we first need to create a user that will own the database:
@@ -35,3 +43,12 @@ WordPress needs a database, and to create a database we first need to create a u
 
 The username is automatically prefixed with "c00" where `00` is the ID of the client. You can double-check that ID by selecting top menu "Client". The list of clients will show the ID.
 
+# Create a database
+
+- In the left menu select "Databases"
+- Click the green button "Add new Database"
+- Select the site you created for the NOG
+- As database name enter "wp"
+- Select the "Database user" you just created
+- Change the "Database charset" to "UTF8MB4"
+- Save
