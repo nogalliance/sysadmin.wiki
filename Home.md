@@ -2,5 +2,5 @@
 
 ## Manuals
 
-- [Setting up a new NOG](nog-setup)
+- [Setting up a new NOG](Setting-up-a-new-NOG)
 
