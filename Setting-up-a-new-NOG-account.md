@@ -1,5 +1,3 @@
-# Create a new "client"
-
 - Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
 - In the top menu select "Clients"
 - In the menu on the left select "Add Client"
