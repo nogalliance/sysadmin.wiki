@@ -1,0 +1,21 @@
+# Using `nog.community`
+
+- Log in to [admin.nogalliance.org](https://admin.nogalliance.org)
+- In the top menu select "DNS"
+- From the list select the 'nog.community' domain
+- Select the "Records" tab
+- First we set up the DNS for the website:
+  - Press the green "CNAME" button to create a new CNAME
+  - As hostname use the region/country of the NOG (for UgNOG for example use `ug`)
+  - As target hostname use `nog.community.` (don't forget the `.` at the end!)
+  - And Save
+- Then we set up the DNS for Indico:
+  - Press the green "CNAME" button to create a new CNAME
+  - As hostname use `events.` followed by the region/country of the NOG (for UgNOG for example use `events.ug`)
+  - As target hostname use `indico.nogalliance.org.` (don't forget the `.` at the end!)
+  - And Save
+- Then set up the DNS for Nextcloud:
+  - Press the green "CNAME" button to create a new CNAME
+  - As hostname use `cloud.` followed by the region/country of the NOG (for UgNOG for example use `cloud.ug`)
+  - As target hostname use `nog.community.` (don't forget the `.` at the end!)
+  - And Save
