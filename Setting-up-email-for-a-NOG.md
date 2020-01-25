@@ -42,6 +42,10 @@ If the NOG wants to host their mailboxes with us then we can create them:
 
 NOGs can also log in to [admin.nogalliance.org](https://admin.nogalliance.org) themselves using the username and password created when [setting up their client account](Setting-up-a-new-NOG-account) to manage their own mailboxes.
 
+The user of a mailbox can also log in to [admin.nogalliance.org](https://admin.nogalliance.org) using their mailbox email address and password to change their own ansi-spam settings and other mailbox settings.
+
+All mailboxes can be used on https://webmail.nogalliance.org/, just log in with email address and password.
+
 # Setting up mailbox aliases
 
 An alias is an extra email address for a mailbox. The mailbox user can then also use this alias when sending email from the webmail interface.
